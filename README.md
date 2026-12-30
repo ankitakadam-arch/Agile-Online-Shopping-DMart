@@ -6,4 +6,5 @@ Mini Project for Agile Practical
  Student A
  Student B
  
-
+## Branching Stategy
+Feature branches:Feature-Grocery-Deatils
